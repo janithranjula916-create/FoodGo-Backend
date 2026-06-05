@@ -320,3 +320,12 @@ payment handling, delivery management, and reporting.
 - Customer restaurant ratings
 - Notification system
 - More unit and integration tests
+---
+## Team Members
+
+| Name | Student ID |
+|------|------------|
+| C I Peterson | KAHNDSE261F-002 |
+| R M C N B Rathnayaka | KAHNDSE261F-014 |
+| D M J R Disanayaka | KAHNDSE261F-015 |
+| H M L C Weerakkodi | KAHNDSE261F-016 |
